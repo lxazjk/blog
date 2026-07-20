@@ -1,0 +1,105 @@
+site_name: lxazjk's blog
+site_url: https://blog.lxazjk.me/
+site_author: lxazjk
+site_description: Personal blog of lxazjk
+
+repo_url: https://github.com/lxazjk/blog
+repo_name: lxazjk/blog
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: material/feather
+    repo: fontawesome/brands/github
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/lxazjk
+      name: GitHub
+    - icon: material/home
+      link: https://lxazjk.me
+      name: Home
+    - icon: material/email
+      link: mailto:3230104546@zju.edu.cn
+      name: Email
+  generator: false
+
+plugins:
+  - search
+  - blog:
+      blog_dir: .
+      post_url_format: "{slug}"
+      archive_date_format: yyyy/MM
+      categories_allowed:
+        - OS
+        - Training
+        - Inference
+        - Multimodal
+        - HPC
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

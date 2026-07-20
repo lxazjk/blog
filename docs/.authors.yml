@@ -1,0 +1,7 @@
+# Post authors. Reference a key via `authors:` in a post's front matter.
+authors:
+  lxazjk:
+    name: lxazjk
+    description: ""
+    avatar: https://github.com/lxazjk.png
+    url: https://lxazjk.me

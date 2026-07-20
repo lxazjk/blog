@@ -1,0 +1,35 @@
+/* ---- lxazjk's blog · custom styles ---- */
+
+/* Slightly wider content area */
+.md-grid {
+  max-width: 60rem;
+}
+
+/* Headings with a touch more weight */
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Softer link underline on hover */
+.md-typeset a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease;
+}
+.md-typeset a:hover {
+  border-bottom-color: currentColor;
+}
+
+/* Rounded blog cards and code blocks */
+.md-typeset .md-post {
+  border-radius: 0.6rem;
+}
+.md-typeset pre > code {
+  border-radius: 0.4rem;
+}
+
+/* Slightly stronger blockquote bar */
+.md-typeset blockquote {
+  border-left-width: 0.2rem;
+}
