@@ -32,14 +32,14 @@ theme:
         name: Switch to light mode
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
     - navigation.top
     - navigation.instant
-    - navigation.instant.progress
     - navigation.tracking
     - navigation.footer
     - search.suggest
     - search.highlight
-    - search.share
     - content.code.copy
     - content.code.annotate
     - toc.follow
@@ -62,16 +62,7 @@ extra:
 
 plugins:
   - search
-  - blog:
-      blog_dir: .
-      post_url_format: "{slug}"
-      archive_date_format: yyyy/MM
-      categories_allowed:
-        - OS
-        - Training
-        - Inference
-        - Multimodal
-        - HPC
+  - awesome-pages
 
 markdown_extensions:
   - abbr
